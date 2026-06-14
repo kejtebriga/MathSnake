@@ -35,19 +35,4 @@ MathSnake.java   — vsa koda v eni datoteki
   └── NumberItem    — številka na polju z vrednostjo in oznako pravilnosti
 ```
 
-## Uporabljene tehnike (iz predavanj PRO2)
 
-- `JFrame`, `JPanel`, `paintComponent` z `Graphics` (java-3)
-- `BorderLayout` za postavitev — NORTH za nastavitve, CENTER za igro (java-3)
-- `JComboBox`, `JButton`, `JLabel` za nastavitve (java-4)
-- `ActionListener` za gumb (java-4)
-- `KeyListener` z vsemi tremi metodami za tipke (java-4)
-- `MouseListener` za miškine klike
-- Animacija z `while (true) Thread.sleep(40)` (java-3, java-4)
-- `ArrayList` za telo kače in seznam številk (java-2)
-- Dedovanje razredov (`extends JFrame`, `extends JPanel`) (java-2)
-- Vmesnik `implements KeyListener, MouseListener` (java-2)
-- Anonimni razredi za poslušalce dogodkov (java-4)
-- Risanje z `fillRect`, `fillOval`, `drawString`, `drawRect` (java-3)
-- `FontMetrics` za centriranje besedila (java-3)
-- `getWidth()`, `getHeight()` za prilagajanje velikosti okna (java-3)
