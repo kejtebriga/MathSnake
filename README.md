@@ -2,7 +2,6 @@
 
 Izobraževalna igrica v stilu klasične kače, kjer kača pobira pravilne matematične rezultate. Namenjena otrokom za vadbo seštevanja, odštevanja in poštevanke.
 
-Projekt je nastal v okviru predmeta **Programiranje 2** na Fakulteti za matematiko in fiziko Univerze v Ljubljani.
 
 ## Pravila igre
 
@@ -23,7 +22,7 @@ javac -encoding UTF-8 MathSnake.java
 java MathSnake
 ```
 
-Potrebna je nameščena Java (JDK 8 ali novejša).
+
 
 ## Struktura
 
